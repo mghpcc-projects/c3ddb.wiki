@@ -7,7 +7,7 @@
 7. [How to Submit a Batch Job](https://github.com/mghpcc-projects/c3ddb/wiki/How-to-Submit-a-Batch-Job)
 8. [Using Software and Applications in the Cluster](https://github.com/mghpcc-projects/c3ddb/wiki/Using-Software-and-Applications-in-the-Cluster)
 9. [Starting Software and Applications](https://github.com/test/wiki/Starting-Software-and-Applications)
-10. [Editors and Viewers](https://github.com/mghpcc-projects/c3ddb/Editors-and-Viewers)
+10. [Editors and Viewers](https://github.com/mghpcc-projects/c3ddb/wiki/Editors-and-Viewers)
 11. [File Transfer](https://github.com/mghpcc-projects/c3ddb/wiki/File-Transfer)
 12. [Best Practices for Job Submission](https://github.com/mghpcc-projects/c3ddb/wiki/Best-Practices-for-Job-Submission)
 13. [FAQ](https://github.com/mghpcc-projects/c3ddb/wiki/FAQ)
